@@ -1,10 +1,10 @@
-- [Welcome to the hexo-theme-griddy wiki!](#welcome-to-the-hexo-theme-griddy-wiki-)
+## Welcome to The Griddy
+Let's put your artwork on the clean look of blog
   * [Installation](#installation)
   * [Site Settings](#site-settings)
   * [Getting Started with Post](#getting-started-with-post)
   * [Create Another Page](#create-another-page)
 
-## Welcome to the hexo-theme-griddy wiki!
 ### Installation
 
 [Install hexo first](https://hexo.io/)
