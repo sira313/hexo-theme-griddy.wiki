@@ -1,3 +1,9 @@
+- [Welcome to the hexo-theme-griddy wiki!](#welcome-to-the-hexo-theme-griddy-wiki-)
+  * [Installation](#installation)
+  * [Site Settings](#site-settings)
+  * [Getting Started with Post](#getting-started-with-post)
+  * [Create Another Page](#create-another-page)
+
 ## Welcome to the hexo-theme-griddy wiki!
 ### Installation
 
