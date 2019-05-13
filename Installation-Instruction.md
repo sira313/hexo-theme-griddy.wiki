@@ -76,7 +76,10 @@ highlight_theme: night eighties
 
 ```
 ### Getting Started with Post
-1. Create post.`$ hexo new post "Oh Yeah!"`
+1. Create post.
+```
+$ hexo new post "Oh Yeah!"
+```
 2. Edit file in `source` > `post`
 3. Category will autoload to the menu
 4. You can load multi images in the header, just like this
@@ -97,6 +100,22 @@ photos:
 - /img/seira.jpg
 - /img/seira2.jpg
 ---
-Here's the caption or description of your photos/
+<!-- Put the caption or description of your photos here -->
 
 ```
+### Create Another Page
+For example
+```
+hexo new page "About"
+```
+Then go to `source` > `About`
+Edit the `About.md` just like this
+```
+---
+title: About
+date: 2018-10-26 17:40:12
+comments: false
+photo: /img/seira.jpg
+---
+<!-- Put your about content here -->
+``` 
