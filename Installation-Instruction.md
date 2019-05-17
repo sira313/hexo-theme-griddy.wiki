@@ -125,8 +125,13 @@ comments: false
 <!-- Put your about content here -->
 ``` 
 ### Fancybox Image on The Post
-Just because i didn't find a better way to makes all images in the article content can be pop up with fancybox yet, i recommend you to do that manually with simple html script on your markdown just like this
+Just because i didn't find a better way to makes all images in the article content can be pop up with fancybox yet, i recommend you to do that manually with 2 simple way on your markdown file
+- html script 
 ```html
-<a href="/img/picture.jpg" data-fancybox="gallery"><img src="/img/picture.jpg" alt="picture"></a>
+<a href="/img/picture.jpg" data-fancybox="gallery"><img class="has-rounded-corner" src="/img/picture.jpg" alt="picture"></a>
+```
+- hexo custom tag 
+```
+{% fancybox /your_image_url.jpg your_image_alt %}
 ```
 If you find the better way, please contribute to this project. I'll be happy
