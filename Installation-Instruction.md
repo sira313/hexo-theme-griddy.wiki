@@ -121,7 +121,6 @@ Edit the `About.md` just like this
 title: About
 date: 2018-10-26 17:40:12
 comments: false
-photo: /img/seira.jpg
 ---
 <!-- Put your about content here -->
 ``` 
