@@ -125,3 +125,9 @@ photo: /img/seira.jpg
 ---
 <!-- Put your about content here -->
 ``` 
+### Fancybox Image on Post
+Just because i didn't find a better way to makes all image in the article content can be pop up with fancybox yet, i recommend you to do that manually with simple html script on your markdown just like this
+```html
+<a href="/img/picture.jpg" data-fancybox="gallery"><img src="/img/picture.jpg" alt="picture"></a>
+```
+If you find the better way, please contribute to this project. I'll be happy
