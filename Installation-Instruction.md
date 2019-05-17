@@ -108,7 +108,7 @@ photos:
 - /img/seira.jpg
 - /img/seira2.jpg
 ---
-<!-- Put the caption or description of your photos here -->
+<!-- Put your content post here -->
 
 ```
 ### Create Another Page
