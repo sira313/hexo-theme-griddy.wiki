@@ -1,0 +1,1 @@
+_“Art and love are the same thing: It’s the process of seeing yourself in things that are not you.”_ ― **Pablo Picasso**
