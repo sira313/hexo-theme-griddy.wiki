@@ -4,6 +4,8 @@ Let's put your artwork on the clean look of blog
   * [Site Settings](#site-settings)
   * [Getting Started with Post](#getting-started-with-post)
   * [Create Another Page](#create-another-page)
+  * [Fancybox Image on The Post](#fancybox-image-on-the-post)
+
 
 ### Installation
 
@@ -125,7 +127,7 @@ comments: false
 <!-- Put your about content here -->
 ``` 
 ### Fancybox Image on The Post
-Just because i didn't find a better way to makes all images in the article content can be pop up with fancybox yet, i recommend you to do that manually with 2 simple way on your markdown file
+Just because i didn't find a better way to makes all images in the article content can be pop up with fancybox yet, i recommend you to do that manually with 2 simple way on your markdown file:
 - html script 
 ```html
 <a href="/img/picture.jpg" data-fancybox="gallery"><img class="has-rounded-corner" src="/img/picture.jpg" alt="picture"></a>
