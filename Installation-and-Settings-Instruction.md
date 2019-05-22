@@ -5,6 +5,7 @@ Let's put your artwork on the clean look of blog
   * [Getting Started with Post](#getting-started-with-post)
   * [Create Another Page](#create-another-page)
   * [Fancybox Image on The Post](#fancybox-image-on-the-post)
+  * [Infinite Scroll](#infinite-scroll)
 
 
 ### Installation
@@ -137,3 +138,6 @@ Just because i didn't find a better way to makes all images in the article conte
 {% fancybox /your_image_url.jpg your_image_alt %}
 ```
 If you find the better way, please contribute to this project. I'll be happy
+
+### Infinite Scroll
+This theme is using [Hexo-infinite-scroll](https://github.com/FrontendSophie/hexo-infinite-scroll), you don't have to install anything. If you want to activate it, you just need to set all `per_page` in `_config.yml` in the blog directory to empty to disable the pagination.
