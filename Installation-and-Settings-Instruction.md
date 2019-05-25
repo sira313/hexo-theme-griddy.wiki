@@ -1,12 +1,13 @@
 ## Welcome to The Griddy
-Let's put your artwork on the clean look of blog
-  * [Installation](#installation)
-  * [Site Settings](#site-settings)
-  * [Getting Started with Post](#getting-started-with-post)
-  * [Create Another Page](#create-another-page)
-  * [Fancybox Image on The Post](#fancybox-image-on-the-post)
-  * [Infinite Scroll](#infinite-scroll)
 
+Let's put your artwork on the clean look of blog
+
+- [Installation](#installation)
+- [Site Settings](#site-settings)
+- [Getting Started with Gallery](#getting-started-with-gallery)
+- [Create Another Page](#create-another-page)
+- [Fancybox Image on The Post](#fancybox-image-on-the-post)
+- [Infinite Scroll](#infinite-scroll)
 
 ### Installation
 
@@ -84,14 +85,19 @@ social:
 highlight_theme: night eighties
 
 ```
-### Getting Started with Post
+
+### Getting Started with Gallery
+
 1. Create post.
+
 ```
 $ hexo new post "Oh Yeah!"
 ```
+
 2. Edit file in `source` > `post`
 3. Category will autoload to the menu
 4. You can load multi images in the header, just like this
+
 ```
 ---
 title: Oh Yeah!
@@ -112,13 +118,18 @@ photos:
 <!-- Put your content post here -->
 
 ```
+
 ### Create Another Page
+
 For example
+
 ```
 hexo new page "About"
 ```
+
 Then go to `source` > `About`
 Edit the `About.md` just like this
+
 ```
 ---
 title: About
@@ -126,18 +137,26 @@ date: 2018-10-26 17:40:12
 comments: false
 ---
 <!-- Put your about content here -->
-``` 
+```
+
 ### Fancybox Image on The Post
+
 Just because i didn't find a better way to makes all images in the article content can be pop up with fancybox yet, i recommend you to do that manually with 2 simple way on your markdown file:
+
 - html script 
+
 ```html
 <a href="/img/picture.jpg" data-fancybox="gallery"><img class="has-rounded-corner" src="/img/picture.jpg" alt="picture"></a>
 ```
+
 - hexo custom tag 
+
 ```
 {% fancybox /your_image_url.jpg your_image_alt %}
 ```
+
 If you find the better way, please contribute to this project. I'll be happy
 
 ### Infinite Scroll
+
 This theme is using [Hexo-infinite-scroll](https://github.com/FrontendSophie/hexo-infinite-scroll), you don't have to install anything. If you want to activate it, you just need to set all `per_page` in `_config.yml` in the blog directory to empty to disable the pagination.
