@@ -96,7 +96,7 @@ $ hexo new post "Oh Yeah!"
 
 2. Edit file in `source` > `post`
 3. Category will autoload to the menu
-4. You can load multi images in the header, just like this
+4. You can load multi images in the header and set different [Open Graph Image](http://ogp.me/) for every post, just like this
 
 ```
 ---
@@ -111,6 +111,7 @@ tags:
   - red
 categories: Digital Painting
 cover_index: /img/450x450/seira.jpg
+opengraphimage: /img/450x450/seira.jpg
 photos: 
 - /img/seira.jpg
 - /img/seira2.jpg
@@ -155,8 +156,8 @@ Just because i didn't find a better way to makes all images in the article conte
 {% fancybox /your_image_url.jpg your_image_alt %}
 ```
 
-If you find the better way, please contribute to this project. I'll be happy
+> If you find the better way, please contribute to this project. I'll be happy...
 
 ### Infinite Scroll
 
-This theme is using [Hexo-infinite-scroll](https://github.com/FrontendSophie/hexo-infinite-scroll), you don't have to install anything. If you want to activate it, you just need to set all `per_page` in `_config.yml` in the blog directory to empty to disable the pagination.
+This theme is using [Jquery Masonry](https://masonry.desandro.com/) just like [this sample](https://tympanus.net/Development/GridLoadingEffects/index8.html). It's infinite scroll by default, you just need to leave empty all `per_page` in the `_config.yml`. And don't worry about webspeed, it's amazing...
