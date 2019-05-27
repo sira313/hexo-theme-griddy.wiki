@@ -161,3 +161,4 @@ Just because i didn't find a better way to makes all images in the article conte
 ### Infinite Scroll
 
 This theme is using [Jquery Masonry](https://masonry.desandro.com/) just like [this sample](https://tympanus.net/Development/GridLoadingEffects/index8.html). It's infinite scroll by default, you just need to leave empty all `per_page` in the `_config.yml`. And don't worry about webspeed, it's amazing...
+![webspeed](https://cdn.statically.io/img/raw.githubusercontent.com/sira313/hexo-theme-griddy/master/webspeed.png)
