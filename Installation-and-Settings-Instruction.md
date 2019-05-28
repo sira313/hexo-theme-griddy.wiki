@@ -32,7 +32,7 @@ Modify the `Config Theme` in `/themes/griddy/_config.yml`
 ```yaml
 # THIS IS MY SAMPLE CONFIG, YOU NEED TO MODIFY TO YOURS
 
-keywords: Aflasio,Gallery,Artwork,Portfolio
+location: Indonesia, West Borneo
 
 menu:
   About: /about #you need to create "about" page first
