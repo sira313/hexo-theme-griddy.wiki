@@ -7,7 +7,7 @@ Let's put your artwork on the clean look of blog
 - [Getting Started with Gallery](#getting-started-with-gallery)
 - [Create Another Page](#create-another-page)
 - [Fancybox Image on The Post](#fancybox-image-on-the-post)
-- [Infinite Scroll](#infinite-scroll)
+- [Lazyload](#lazyload)
 
 ### Installation
 
@@ -158,7 +158,7 @@ Just because i didn't find a better way to makes all images in the article conte
 
 > If you find the better way, please contribute to this project. I'll be happy...
 
-### Infinite Scroll
+### Lazyload
 
-This Theme use [Jquery Masonry](https://masonry.desandro.com/) to give lazy load effect by default just like [this sample](https://tympanus.net/Development/GridLoadingEffects/index8.html). Just edit the `_config.yml` on your blog's directory, leave `per_page` value empty to get better effect result. And don't worry about webspeed, it's amazing...
+This Theme use [Jquery Masonry](https://masonry.desandro.com/) to give lazyload effect by default just like [this sample](https://tympanus.net/Development/GridLoadingEffects/index8.html). Just edit the `_config.yml` on your blog's directory, leave `per_page` value empty to get better effect result. And don't worry about webspeed, it's amazing...
 ![webspeed](https://cdn.statically.io/img/raw.githubusercontent.com/sira313/hexo-theme-griddy/master/webspeed.png)
